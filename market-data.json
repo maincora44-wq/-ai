@@ -1,6 +1,6 @@
 {
   "schema": "investment-os-market-v1",
-  "generated_at": "2026-12-15T11:25:57Z",
+  "generated_at": "2026-12-16T05:56:08Z",
   "source": "Yahoo Finance chart endpoint via GitHub Actions; best-effort public quotes",
   "privacy": "No portfolio, holdings, balances, device identifiers, or account data are processed.",
   "sp500": {
@@ -12,26 +12,26 @@
     "status": "ok"
   },
   "kospi": {
-    "value": 5010.04,
-    "change_pct": -2.362,
-    "dma200": 6505.635,
-    "distance_200dma_pct": -22.989,
+    "value": 5055.0698,
+    "change_pct": -1.484,
+    "dma200": 6505.8601,
+    "distance_200dma_pct": -22.3,
     "regime": "RISK-OFF",
     "status": "ok"
   },
   "usdkrw": {
-    "value": 1339.6801,
-    "change_pct": 1.236,
-    "dma200": 1428.6554,
-    "distance_200dma_pct": -6.228,
+    "value": 1349.89,
+    "change_pct": 2.014,
+    "dma200": 1427.9588,
+    "distance_200dma_pct": -5.467,
     "regime": "N/A",
     "status": "ok"
   },
   "us10y": {
-    "value": 4.859,
-    "change_pct": -0.491,
-    "dma200": 4.6685,
-    "distance_200dma_pct": 4.081,
+    "value": 4.839,
+    "change_pct": -0.412,
+    "dma200": 4.6724,
+    "distance_200dma_pct": 3.565,
     "regime": "N/A",
     "status": "ok"
   },
