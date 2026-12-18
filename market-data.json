@@ -1,13 +1,13 @@
 {
   "schema": "investment-os-market-v1",
-  "generated_at": "2026-12-18T16:14:12Z",
+  "generated_at": "2026-12-18T20:32:18Z",
   "source": "Yahoo Finance chart endpoint via GitHub Actions; best-effort public quotes",
   "privacy": "No portfolio, holdings, balances, device identifiers, or account data are processed.",
   "sp500": {
-    "value": 7287.04,
-    "change_pct": 1.257,
-    "dma200": 7379.3431,
-    "distance_200dma_pct": -1.251,
+    "value": 7298.7798,
+    "change_pct": 1.42,
+    "dma200": 7379.4018,
+    "distance_200dma_pct": -1.093,
     "regime": "RISK-OFF",
     "status": "ok"
   },
@@ -20,18 +20,18 @@
     "status": "ok"
   },
   "usdkrw": {
-    "value": 1341.9301,
-    "change_pct": -0.833,
-    "dma200": 1426.6598,
-    "distance_200dma_pct": -5.939,
+    "value": 1341.47,
+    "change_pct": -0.867,
+    "dma200": 1426.6575,
+    "distance_200dma_pct": -5.971,
     "regime": "N/A",
     "status": "ok"
   },
   "us10y": {
-    "value": 4.987,
-    "change_pct": 0.322,
-    "dma200": 4.6853,
-    "distance_200dma_pct": 6.44,
+    "value": 4.979,
+    "change_pct": 0.161,
+    "dma200": 4.6852,
+    "distance_200dma_pct": 6.27,
     "regime": "N/A",
     "status": "ok"
   },
